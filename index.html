@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Immigration to Italy – Practical Guide</title>
+  <meta name="description" content="Clear, up‑to‑date information about immigration, visas, residence permits, work, study, and life in Italy." />
+  <style>
+    :root {
+      --bg: #f7f7fb;
+      --card: #ffffff;
+      --primary: #0a6cff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #eef2ff, var(--bg));
+      line-height: 1.6;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.85); backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .logo { font-weight: 800; letter-spacing: .3px; }
+    .logo span { color: var(--primary); }
+    .nav a { color: var(--text); text-decoration: none; font-weight: 600; margin-left: 14px; }
+    .nav a:hover { color: var(--primary); }
+
+    .hero {
+      padding: 64px 16px 40px;
+      text-align: center;
+    }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 10px; }
+    .hero p { color: var(--muted); max-width: 760px; margin: 0 auto 22px; }
+    .cta { display: inline-flex; gap: 12px; }
+    .btn {
+      border: 0; padding: 12px 18px; border-radius: 12px;
+      font-weight: 700; cursor: pointer; text-decoration: none;
+    }
+    .btn.primary { background: var(--primary); color: #fff; }
+    .btn.secondary { background: #e5e7eb; color: #111827; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border-radius: 16px; padding: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+    .card h3 { margin-top: 0; }
+    .badge { display: inline-block; background: #eef2ff; color: #3730a3; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+    section { padding: 28px 16px; }
+    section h2 { font-size: clamp(22px, 3vw, 32px); margin-bottom: 10px; }
+    section p.lead { color: var(--muted); margin-bottom: 16px; }
+
+    .list { padding-left: 18px; }
+    .list li { margin-bottom: 8px; }
+
+    .faq details { background: var(--card); border-radius: 12px; padding: 14px; margin-bottom: 10px; box-shadow: 0 6px 18px rgba(0,0,0,.05); }
+    .faq summary { font-weight: 700; cursor: pointer; }
+
+    footer { border-top: 1px solid #e5e7eb; padding: 24px 16px; color: var(--muted); }
+    .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 16px; }
+
+    .note { background: #ecfeff; border-left: 4px solid #06b6d4; padding: 12px; border-radius: 8px; }
+
+    @media (max-width: 600px) {
+      .nav .links { display: none; }
+    }
+  </style>
+ <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const btn = document.getElementById("themeBtn");
+
+  btn.addEventListener("click", function () {
+    // VERY OBVIOUS CHANGE
+    document.body.style.background = "red";
+    document.body.style.color = "yellow";
+    btn.textContent = "JS WORKED ✔️";
+  });
+
+});
+</script>
+
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">Italy<span>Immigration</span></div>
+      <nav class="links">
+        <a href="#visas">Visas</a>
+        <a href="#residence">Residence</a>
+        <a href="#work">Work</a>
+        <a href="#study">Study</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your Practical Guide to Immigration in Italy</h1>
+      <p>Clear information about visas, residence permits, work, study, family reunification, and daily life—designed for international applicants.</p>
+      <div class="cta">
+        <a class="btn primary" href="#visas">Get Started</a>
+        <a class="btn secondary" href="#faq">Common Questions</a>
+      </div>
+    </section>
+
+    <section id="visas">
+      <div class="container">
+        <h2>Italian Visas</h2>
+        <p class="lead">Choose the correct visa based on your purpose of stay.</p>
+        <div class="grid">
+          <div class="card">
+            <span class="badge">Short Stay</span>
+            <h3>Schengen Visa (Type C)</h3>
+            <p>For tourism, business, or visits up to 90 days within a 180‑day period.</p>
+            <ul class="list">
+              <li>Passport & travel insurance</li>
+              <li>Proof of accommodation & funds</li>
+              <li>Return ticket</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="badge">Long Stay</span>
+            <h3>National Visa (Type D)</h3>
+            <p>Required for stays longer than 90 days (work, study, family).</p>
+            <ul class="list">
+              <li>Purpose‑specific documents</li>
+              <li>Criminal record (when required)</li>
+              <li>Proof of housing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="badge">Special</span>
+            <h3>Other Categories</h3>
+            <p>Self‑employment, research, religious activities, and more.</p>
+            <ul class="list">
+              <li>Quotas may apply (Decreto Flussi)</li>
+              <li>Pre‑approval often required</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="residence">
+      <div class="container">
+        <h2>Residence Permit (Permesso di Soggiorno)</h2>
+        <p class="lead">After arrival, apply for your residence permit within 8 days.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>How to Apply</h3>
+            <ol class="list">
+              <li>Collect the kit from Poste Italiane</li>
+              <li>Submit documents & pay fees</li>
+              <li>Attend fingerprints appointment</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Validity</h3>
+            <p>Usually matches your visa purpose (study, work, family).</p>
+          </div>
+          <div class="card">
+            <h3>Renewal</h3>
+            <p>Apply before expiry with updated documents.</p>
+          </div>
+        </div>
+        <div class="note">Tip: Keep copies of every document and postal receipt.</div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <h2>Working in Italy</h2>
+        <p class="lead">Employment options depend on quotas and permits.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Work Visa</h3>
+            <p>Often requires employer sponsorship and quota availability.</p>
+          </div>
+          <div class="card">
+            <h3>EU Blue Card</h3>
+            <p>For highly qualified professionals with a salary threshold.</p>
+          </div>
+          <div class="card">
+            <h3>Self‑Employment</h3>
+            <p>Business plan, funds, and authorization are required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="study">
+      <div class="container">
+        <h2>Studying in Italy</h2>
+        <p class="lead">Italy offers public and private universities with affordable tuition.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Student Visa</h3>
+            <p>Admission letter, funds, housing, and insurance are required.</p>
+          </div>
+          <div class="card">
+            <h3>Work While Studying</h3>
+            <p>Up to limited hours per week as allowed by law.</p>
+          </div>
+          <div class="card">
+            <h3>After Graduation</h3>
+            <p>Convert to work permit under conditions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>Do I need a visa to enter Italy?</summary>
+          <p>It depends on your nationality and purpose of stay.</p>
+        </details>
+        <details>
+          <summary>Can I change my permit type?</summary>
+          <p>Yes, in some cases (e.g., study to work) if requirements are met.</p>
+        </details>
+        <details>
+          <summary>How long does processing take?</summary>
+          <p>Timelines vary by consulate and local police office.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container cols">
+      <div>
+        <strong>Disclaimer</strong>
+        <p>This website provides general information and is not legal advice.</p>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p>Email: info@example.com</p>
+      </div>
+      <div>
+        <strong>Languages</strong>
+        <p>English • Italiano • العربية</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
